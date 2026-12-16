@@ -24,6 +24,10 @@ Referência completa em [docs/VERBS.md](docs/VERBS.md).
 - Elipse E3 licenciado por você para os comandos ao vivo.
 - Nada é gravado sem `--apply`.
 
+## Ecossistema
+
+Parte da lista [awesome-plc-skills](https://github.com/Codyte/awesome-plc-skills) — uma curadoria de skills para agentes de IA, CLIs determinísticas, pontes MCP e gateways de protocolo para engenharia de CLP, IHM e automação industrial.
+
 ## Licença
 
 Software comercial proprietário da **START Automação Industrial Ltda**. Teste grátis de 14 dias. Veja [LICENSE](LICENSE) e a [EULA](https://startautomation.com.br/elipse-cli/eula).
